@@ -1,0 +1,186 @@
+body{
+    background-color: rgb(175, 57, 81);
+    color:rgb(247, 244, 232);
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 16px;
+    margin: 0;
+    
+}
+
+nav{
+    background-color: brown;
+    margin: 20px 10px 5px 5px;
+    padding: 20px;
+
+    border:5px solid rgb(3, 1, 1);
+    font-size: 24px;
+    font-weight: bold;
+}   
+a{
+        color:snow;
+        text-decoration:brown;
+        font-size: 20px;
+}
+nav ul{
+     list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    }
+    
+    a:hover{
+     color:rgb(130, 236, 8);
+    }
+ 
+   header {
+     text-align: center;
+
+   }
+
+   header img{
+    border-radius: 50%;
+    border: 2px solid blue;
+    width: 150px;
+    height: 150px;
+   }
+
+   p{
+     text-indent: 20px;
+     text-align: justify;
+     line-height: 1.5;
+   }
+   
+   .logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+   }
+
+   hr{
+    border:2px solid rgb(7, 175, 187);
+    box-shadow: 5px 2px rgb(12, 12, 12);
+   }
+
+   copy{
+    text-align: center;
+    justify-content: center;
+   }
+
+   footer{
+    margin-top: 50px;
+    height: 200px;
+    background-image: linear-gradient(rgb(20, 20, 19));
+    text-align: center;
+    border-top: 5px solid rgb(25, 60, 80);
+    color:rgb(255, 255, 255);
+    padding: 10px;
+   }
+
+   iframe{
+    width: 50%;
+    height: 350px;
+   }
+
+   .projeto{
+    display:flex;
+    justify-content: center;
+    
+   }
+   
+   #textoP{
+    text-align: center;
+    font-family: cursive;
+    color: rgb(9, 150, 150);
+   }
+
+   /*Formatação da página Contatos*/
+
+   h1{
+    text-align: center;
+    
+   }
+
+   .form-grupo{
+    text-align: center;
+    
+   }
+
+   .form-grupo label{
+    display: block;
+    margin-bottom: 5px;
+    font-size: 15px;
+    font-weight: bold;
+
+   }
+
+   .form-grupo input,
+   .form-grupo textarea{
+        width: 80%;
+        padding: 10px;
+        border-radius: 8px;
+        box-sizing:border-box;
+   }
+
+   /*Formatação do botão*/
+   button[type="submit"],
+   button[type="reset"]{
+     width: 20%;
+     padding: 15px;
+     border: none;
+     border-radius: 5px;
+     font-size: 14px;
+     cursor:pointer;
+   }
+
+    button[type="submit"]{
+      background-color: rgb(223, 216, 216);
+    }
+   
+    button[type="reset"]{
+      background-color: rgb(255, 255, 255);
+   
+    }
+    .botao{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    button[type="submit"]:hover{
+      background-color: rgb(183, 218, 28);
+
+    }
+
+    button[type="reset"]:hover{
+      background-color: rgb(223, 10, 10);
+
+    }
+    /*modo escuro */
+ body{
+      background-color: white;
+      color: black;
+      transition: 0.3s;
+ }   
+
+body.dark-mode{
+      background-color: black;
+      color: white;
+      transition: 0.3s;
+ }
+ .bMode{
+      padding: 5px;
+      background-color: transparent;
+      border: none;
+      font-size: 2rem;
+ }
+
+ /*Active Menu*/
+
+ nav a:hover,
+ nav a.active{
+   color: gold;
+   box-shadow: 10px 5px rgb(107, 107, 255);
+ }

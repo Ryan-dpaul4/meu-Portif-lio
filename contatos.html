@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Author" content="RYAN">
+    <title>Contatos</title>
+    <link rel="stylesheet" href="./CSS/estilo.css">
+</head>
+<body>
+    <nav>
+       <a href="home.html"><li>Home</li></a>
+       <a href="projetos.html"><li>Projetos</li></a>
+       <a href="contatos.html" class="active"><li>Contatos</li></a>
+    </nav>
+    <main>
+        <h1>Entre em contato conosco</h1>
+       <form action="https://api.staticforms.dev/submit" method="post">
+        <input type = "hidden" name = "apiKey" value = "sf_17b17d0dfd82ee54b982c076"/>
+            <input type="hidden" name="redirectTo" value="http://127.0.0.1:5500/obrigado.html"/>
+        <div class="form-grupo">
+            <label for="nome">Nome</label>
+            <input type="text" name="#" id="Nome" placeholder="Ex: Ryan pinto" required>
+
+        </div>
+       <div class="form-grupo">
+       <label for="email">E-mail</label> 
+       <input type="email" name="#" id="email" placeholder="exemplo@gmail.com" required> 
+        
+        </div>
+        <div class="form-grupo">
+              <label for="fone">Telefone</label> 
+       <input type="text" name="#" id="fone" placeholder="(92)999-9999"> 
+        </div>
+
+        <div class="form-grupo">
+            <label for="sms">Mensagem</label>
+            <input type="text" name="#" id="sms" placeholder="Digite uma Mensagem" rows="15" cols="30" required>
+            <h4>Como soube de nós?</h4>
+            <div class="radio">
+                <input type="radio" name="#" id="redes" value="facebook">
+                <label for="redes">Facebook</label>
+                <input type="radio" name="#" id="insta" value="instagram">
+                <label for="insta">instagram</label>
+
+            </div>
+
+            <div class="botao">
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpar</button>
+
+            </div>
+
+        </div>
+       </form>
+
+
+    </main>
+    <footer>
+
+    </footer>
+</body>
+
+</html>
